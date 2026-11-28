@@ -114,6 +114,86 @@ python3 sevenrooms_agent.py tools     # list Cotlet.dev tools
 python3 sevenrooms_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in SevenRooms
+
+These are real jobs SevenRooms users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in SevenRooms account.
+
+### Shifts and holidays
+
+#### Can ChatGPT or Claude block dates and change shifts for a holiday in SevenRooms?
+
+Yes. SevenRooms handles holidays with a date override on Shifts and Access Rules. With Cotlet, ChatGPT or Claude opens it in your signed-in account and sets it: close lunch, cap dinner covers or add a late seating. Nothing changes until you say yes.
+
+Ask your agent: "Override Saturday December 20 in SevenRooms: close lunch, cap dinner at 60 covers and add a late seating at 9:30pm. Show me before saving."
+
+### Tonight and tomorrow
+
+#### Can ChatGPT or Claude prepare tomorrow's book for the host in SevenRooms?
+
+Yes. With Cotlet, your agent reads tomorrow's reservations in your signed-in SevenRooms account and lists them by time with party size, tags, allergies and notes. It flags VIPs and first timers so the host sees them first.
+
+Ask your agent: "List tomorrow's SevenRooms reservations by time with party size, tags, allergies and notes, and flag VIPs and first timers."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every afternoon from n8n, Make or Zapier to send the host's sheet.
+
+#### Can ChatGPT or Claude tell me about the waitlist and walk-ins tonight in SevenRooms?
+
+Yes. With Cotlet, your agent reads the Waitlist in your signed-in SevenRooms account and tells you how long it is, who has waited longest and which tables free up in the next 30 minutes. It only reads.
+
+Ask your agent: "How long is the SevenRooms waitlist now, who has waited longest, and which tables free up in the next 30 minutes?"
+
+As an API endpoint: Yes. Save the waitlist read as an endpoint in Cotlet and call it from n8n, Make or a script during service.
+
+### Guests and win-backs
+
+#### Can ChatGPT or Claude find the regulars who have not been back in SevenRooms?
+
+Yes. With Cotlet, your agent filters guests tagged Regulars in your signed-in SevenRooms CRM who have not visited in 90 days. It gives you email, last visit and spend as a CSV or a Google Sheet for your win-back email.
+
+Ask your agent: "List SevenRooms guests tagged Regulars with no visit in 90 days with email, last visit and spend, in a sheet for my win-back email."
+
+As an API endpoint: Yes. Save the lapsed-guest list as an endpoint in Cotlet and call it monthly from n8n, Make or Zapier to fill a Google Sheet.
+
+#### Can ChatGPT or Claude handle win-back and birthday emails in SevenRooms?
+
+Partly. SevenRooms Marketing Automation has 13 pre-built emails that run on their own. With Cotlet, your agent shows which are on and how many guests each reached last month, and drafts a win-back email for guests gone 120 days. Nothing is sent until you say yes.
+
+Ask your agent: "Show me which SevenRooms automated emails are on, how many guests each reached last month, and draft a win-back email for guests gone 120 days."
+
+#### Can ChatGPT or Claude list the negative guest feedback I should answer today in SevenRooms?
+
+Yes. With Cotlet, your agent reads guest feedback in your signed-in SevenRooms account and lists the last 3 days under 4 stars, newest first, with the guest, the visit and the comment. It only reads.
+
+Ask your agent: "List SevenRooms guest feedback from the last 3 days under 4 stars with the guest, the visit and the comment, newest first."
+
+As an API endpoint: Yes. Save the feedback list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to post it to Slack.
+
+### No-shows and reports
+
+#### Can ChatGPT or Claude check no-shows and cancellation fees in SevenRooms?
+
+Yes. With Cotlet, your agent reads last month's reservations in your signed-in SevenRooms account and lists no-shows and late cancellations with party size, card on file and the fee charged. It only reads and never charges a card.
+
+Ask your agent: "List SevenRooms no-shows and late cancellations from last month with party size, card on file and the fee charged. Do not charge anything."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script.
+
+#### Can ChatGPT or Claude pull weekly covers and revenue by shift from SevenRooms?
+
+Yes. SevenRooms reports can be exported on demand or scheduled. With Cotlet, your agent reads last week's covers, no-show rate and revenue per cover by shift in your signed-in account and compares them with the week before.
+
+Ask your agent: "Pull last week's SevenRooms covers, no-show rate and revenue per cover by shift and compare it to the week before."
+
+As an API endpoint: Yes. Save the weekly table as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
+### Exports and switching
+
+#### Can ChatGPT or Claude export my guest list from SevenRooms before I switch?
+
+Yes. With Cotlet, your agent goes through the guest profiles and reports in your signed-in SevenRooms account and saves visit history, notes, tags and marketing consent as files you keep. It tells you which fields it could not find.
+
+Ask your agent: "Export the full SevenRooms guest list with visit history, notes, tags and marketing consent as a file and tell me which fields are missing."
+
 ## Questions from SevenRooms users
 
 **Does SevenRooms have an API?**
