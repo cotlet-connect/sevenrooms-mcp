@@ -156,7 +156,7 @@ As an API endpoint: Yes. Save the lapsed-guest list as an endpoint in Cotlet and
 
 #### Can ChatGPT or Claude handle win-back and birthday emails in SevenRooms?
 
-Partly. SevenRooms Marketing Automation has 13 pre-built emails that run on their own. With Cotlet, your agent shows which are on and how many guests each reached last month, and drafts a win-back email for guests gone 120 days. Nothing is sent until you say yes.
+Yes. SevenRooms Marketing Automation has 13 pre-built emails that run on their own. With Cotlet, an automation checks every day in the cloud which are on and how many guests each reached last month, then sends a win-back email to guests gone 120 days. Nothing is sent until you say yes to the rule once. After that it runs alone.
 
 Ask your agent: "Show me which SevenRooms automated emails are on, how many guests each reached last month, and draft a win-back email for guests gone 120 days."
 
